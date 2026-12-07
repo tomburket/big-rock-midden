@@ -1,0 +1,233 @@
+{
+ "edition": 12,
+ "date_long": "December 7, 2026",
+ "topics": "a HIPAA rule · housing investigations · withdrawn guidance · foreign ties · a college sports bill · a kickback settlement · the regents’ compliance report · a finance chief’s contract · a Texas audit book · chatbots and keep-out signs · blue spheres",
+ "sections": [
+  {
+   "id": "enforcement",
+   "title": "Enforcement and Rulemaking",
+   "pill": "Enforcement and\nRulemaking",
+   "cards": [
+    {
+     "tag_class": "tag-enforce",
+     "tag_label": "Policy",
+     "headline": "HHS finalizes HIPAA changes: 15 days to answer a patient’s records request, posted fee schedules, and compliance by July 19, 2027",
+     "source": "Federal Register · November 19, 2026",
+     "summary": "Hospitals, clinics and health plans will have 15 calendar days, down from 30, to answer a patient’s request for their own records under a final rule the Health and Human Services Department published Nov. 19. One 30-day extension remains. The rule also requires posted fee schedules for copies, says when electronic records must be free, ends the signed acknowledgment of the privacy notice, and permits disclosures to social-service and community organizations coordinating a patient’s care. A proposed loosening of the minimum-necessary standard, which limits disclosures to what a task requires, was dropped. The rule takes effect Jan. 19, 2027; compliance is due July 19. Existing vendor contracts can run until Jan. 18, 2028.",
+     "why": "Compliance is due six months after the effective date, and the access deadline, fee schedule and privacy notice changes each reach an academic health center’s patient-facing offices.",
+     "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23429.htm",
+     "link_label": "Read the rule",
+     "landscape": {
+      "tag": "policy",
+      "t": "f6",
+      "t2": "f2",
+      "src_short": "Federal Register · Nov 19",
+      "gloss": "91 FR 74848, FR Doc. 2026-23429, RIN 0945-AA00, HHS OCR; filed Nov. 16, published Nov. 19; effective Jan. 19, 2027, compliance July 19, 2027 as printed (alerts printing Jan. 18/July 17 are wrong); 45 CFR 164.532(e) BAA deemed compliance to Jan. 18, 2028; minimum-necessary exception NOT finalized; browser-verbatim, Opus V2 Dec. 5",
+      "img": null
+     }
+    },
+    {
+     "tag_class": "tag-enforce",
+     "tag_label": "Policy",
+     "headline": "HUD opens Fair Housing Act investigations into student housing at 28 colleges, four of them in the Big Ten",
+     "source": "Department of Housing and Urban Development · December 3, 2026",
+     "summary": "The Department of Housing and Urban Development said Dec. 3 it has opened investigations into 28 colleges and universities over “potentially unlawful race-based student housing policies, practices, and programs.” Its release cites only the Fair Housing Act, the 1968 law against housing discrimination, and no education statute. The list includes Rutgers, UCLA, Oregon and Washington. HUD sets no deadline and demands no documents; it says findings could lead to formal complaints, charges or referral to the Justice Department. The University of Minnesota is not among the 28. News reports in July said HUD had opened a separate inquiry into housing there; that has not been confirmed here from a HUD document.",
+     "why": "Student housing is a university operation, and this release shows a housing agency, not the Education Department, opening the inquiries and controlling any referral to Justice.",
+     "url": "https://www.hud.gov/news/hud-no-26-102",
+     "link_label": "Read the release",
+     "landscape": {
+      "tag": "policy",
+      "t": "f6",
+      "t2": "f2",
+      "src_short": "HUD · Dec 3",
+      "gloss": "HUD No. 26-102, Dec. 3, 2026; 28 listed (counted); Office of Special Investigations examines, FHEO may file complaints; basis stated only as Fair Housing Act; Big Ten membership is ours, not HUD’s; UMN July 2026 inquiry per Fox News Jul. 16 and Just the News Jul. 25 only, HUD notice unread; browser-verbatim, Opus V2 Dec. 5",
+      "img": null
+     }
+    },
+    {
+     "tag_class": "tag-enforce",
+     "tag_label": "Policy",
+     "headline": "Education Department withdraws 108 more guidance documents, including four on race in college admissions, and names no replacements",
+     "source": "Federal Register · December 4, 2026",
+     "summary": "The Education Department published a notice Dec. 4 listing 118 rescinded guidance documents: 10 withdrawn earlier and 108 withdrawn by the notice itself. Most concern elementary and secondary schools. For colleges, it withdraws four documents on race in admissions and financial aid, dated 1979, 1994, 2003 and 2008, each citing the Supreme Court’s 2023 ruling against race-conscious admissions. It also withdraws 2021 and 2024 Title IX materials and a 2024 guide on discriminatory use of artificial intelligence. The department says it “will no longer rely on these documents as statements of its current interpretation, policy, or enforcement position.” Guidance lacks the force of law, the notice says, and it names nothing in its place.",
+     "why": "The notice removes the department’s written positions on race in admissions and on the 2024 Title IX rule without stating what its current positions are.",
+     "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-04/html/2026-24677.htm",
+     "link_label": "Read the notice",
+     "landscape": {
+      "tag": "policy",
+      "t": "f6",
+      "t2": "f2",
+      "src_short": "Federal Register · Dec 4",
+      "gloss": "91 FR 79690, FR Doc. 2026-24677, Office of the Secretary; 118 = Table 1 (10, rescinded earlier) + Table 2 (108); postsecondary race items 1979, 1994 (cite SFFA and E.O. 14173), 2003 (Parents Involved, SFFA), 2008 (Fisher, SFFA); different document and issuer from the Oct. 23 DOJ/ED notice (e10c7); browser-verbatim, Opus V2 Dec. 5",
+      "img": null
+     }
+    },
+    {
+     "tag_class": "tag-enforce",
+     "tag_label": "Policy",
+     "headline": "Education and State urge university presidents and boards to audit ties to entities on 10 federal watchlists; nothing is required",
+     "source": "Federal Student Aid · November 17, 2026",
+     "summary": "A joint letter from the Education and State departments, posted Nov. 17, is addressed to “presidents and governing boards” of American colleges. It urges them to audit their institutions’ financial ties to foreign entities on 10 federal watchlists, including the Commerce Department’s Entity List, and says the work should have sustained oversight from chief executives and boards. Nothing is required and no deadline is set, but the letter ties accurate foreign-funding reporting to keeping eligibility for future federal funding. It says colleges disclosed about $9.07 billion in foreign gifts and contracts in two 2026 reporting periods, about $67 million of it from watchlisted entities. The letter was read here in machine summary.",
+     "why": "The letter is addressed to governing boards as well as presidents, and it links foreign-funding disclosure to an institution’s eligibility for federal funds.",
+     "url": "https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-11-17/joint-letter-regarding-protection-americas-university-based-research-enterprise-foreign-interference",
+     "link_label": "Read the announcement",
+     "landscape": {
+      "tag": "policy",
+      "t": "f6",
+      "t2": "f2",
+      "src_short": "Federal Student Aid · Nov 17",
+      "gloss": "FSA GENERAL-26-72, posted Nov. 17, 2026 (aged two days; editor override Dec. 7); announcement browser-verbatim; letter PDF fetch-layer only: urges/encourages, no requirement, no deadline; Section 117 totals $9,069,549,356.65 (periods ending Jan. 31 and Jul. 31, 2026), $67,359,686.72 from watchlisted counterparties; Opus V2 Dec. 5",
+      "img": null
+     }
+    },
+    {
+     "tag_class": "tag-enforce",
+     "tag_label": "Policy",
+     "headline": "The college sports bill the House takes up this week would require a health and safety officer independent of athletics",
+     "source": "U.S. Congress, S. 4668 · House floor, week of December 7, 2026",
+     "summary": "The Protect College Sports Act, which the Senate passed 77–22 on Sept. 28, is on the House majority leader’s schedule for Wednesday, Dec. 9, or later this week; as of Dec. 7 no rule for debate had been reported. Coverage has centered on antitrust protection and athlete pay. The Senate text also places duties on each institution: an athletic health and safety officer independent of the athletic department, medical staff with final say on return to play, five years of out-of-pocket medical coverage after eligibility ends in Division I, and yearly reports on athletics revenue and spending. The House is considering an amended version not read here.",
+     "why": "As the Senate wrote it, the bill would place medical-independence and reporting duties on the institution itself, outside the athletic department.",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4668",
+     "link_label": "Read the bill",
+     "landscape": {
+      "tag": "policy",
+      "t": "f6",
+      "t2": "f2",
+      "src_short": "Congress · Dec 9",
+      "gloss": "S. 4668, engrossed in Senate Sept. 28, 2026 (Roll Call 250, 77–22); Secs. 104, 106, 107 browser-verbatim, Sec. 119 fetch-layer, Titles II–III unread; House: held at desk Oct. 5; Rules Committee Print 119-42 unread; Majority Leader schedule week of Dec. 7 lists it pursuant to a rule Dec. 9 and balance of week; Rules Committee pages read in the browser Dec. 7: no meeting scheduled, no rule; 37 amendment entries, one withdrawn; Opus V4 Dec. 5; RE-READ ON SHIP DAY",
+      "img": null
+     }
+    },
+    {
+     "tag_class": "tag-enforce",
+     "tag_label": "Ruling",
+     "headline": "A device maker’s $53 million kickback settlement describes research grants and royalty payments to research hospitals and their physicians",
+     "source": "Justice Department · November 30, 2026",
+     "summary": "Karl Storz Endoscopy-America, a maker of surgical equipment, agreed to pay $53 million to resolve claims that it gave hospitals and physicians improper inducements to buy its products from 2014 through 2019, the Justice Department announced Nov. 30. The press release mentions research funding to physicians. The settlement agreement goes further: it describes marketing to academic medical centers and alleges research grants and royalty payments to physicians at major research hospitals or to the hospitals themselves, alongside free equipment and meals. No hospital or university is named, and none is a party. The company denies the allegations, and neither document mentions a compliance agreement with the government. The agreement was read here in machine summary.",
+     "why": "The alleged inducements include research grants and royalties, arrangements an academic medical center approves through its own conflict-of-interest and vendor reviews.",
+     "url": "https://www.justice.gov/opa/pr/medical-device-company-pay-53m-resolve-false-claims-act-allegations-relating-improper",
+     "link_label": "Read the release",
+     "landscape": {
+      "tag": "ruling",
+      "t": "f6",
+      "t2": "f2",
+      "src_short": "Justice Department · Nov 30",
+      "gloss": "DOJ release 26-1418, Nov. 30, 2026 (browser-verbatim); U.S. ex rel. Browning v. Karl Storz, No. 2:20-08730 (D.N.J.); $46,350,538.76 federal, $6,649,461.24 states; relators’ $8.75M share comes out of the $53M; Anti-Kickback Statute; allegations only; agreement PDF justice.gov/opa/media/1474691/dl fetch-layer (Recital E); relators not named; Opus V3 Dec. 5",
+      "img": null
+     }
+    }
+   ]
+  },
+  {
+   "id": "governance",
+   "title": "Risk and Governance",
+   "pill": "Risk and\nGovernance",
+   "cards": [
+    {
+     "tag_class": "tag-risk",
+     "tag_label": "Report",
+     "headline": "University of Minnesota regents get the annual compliance report Dec. 10: 1,248 reports in fiscal 2026, a privacy chief planned for 2027",
+     "source": "University of Minnesota Board of Regents · meeting December 10, 2026",
+     "summary": "The University of Minnesota’s Audit & Compliance Committee is scheduled to discuss the annual institutional compliance and conflict-of-interest reports on Dec. 10; no vote is called for. The docket counts 1,248 reports in fiscal 2026 across two channels: 348 through UReport, the university’s reporting line, up from 312, and 900 made directly to central offices. Of those 900, 797 went to Equal Opportunity and Title IX. It lists corrective actions including 10 terminations, without saying which reports they followed. Slides list a chief privacy officer for 2027 and the HIPAA compliance office’s move from Academic Clinical Affairs into the central compliance office. Figures are from a machine reading of the docket PDF.",
+     "why": "The report is the board’s yearly picture of the compliance office, and it puts a reorganization of the university’s privacy function on the 2027 calendar.",
+     "url": "https://regents.umn.edu/sites/regents.umn.edu/files/2026-12/docket-aud-dec2026.pdf",
+     "link_label": "Read the docket",
+     "landscape": {
+      "tag": "report",
+      "t": "f6",
+      "t2": "f4",
+      "src_short": "UMN Regents · Dec 10",
+      "gloss": "Audit & Compliance docket (docket-aud-dec2026.pdf) pp. 111–127, Discussion only, annual; UReports 312 FY25, 348 FY26; central-office reports 900 (EO/Title IX 797); 1,248 is the docket’s ‘Total Reports’; corrective actions 6/44/10, population not stated; CPO and HIPAA office move are ‘Coming in 2027’ slide bullets; CLA opinion unmodified, single audit in process; presenter holds a compliance role, not named; fetch-layer PDF, Opus V1 Dec. 5; no coverage found",
+      "img": null
+     }
+    },
+    {
+     "tag_class": "tag-risk",
+     "tag_label": "Report",
+     "headline": "Minnesota regents take up the finance chief’s contract Dec. 10; approval makes him treasurer, to whom the chief auditor now reports administratively",
+     "source": "University of Minnesota Board of Regents · meeting December 10, 2026",
+     "summary": "The University of Minnesota’s Finance & Operations Committee is scheduled Dec. 10 to take up the employment agreement for the incoming executive vice president for finance and operations: a five-year term from Dec. 31 at a base salary of $775,000. Under the board’s bylaws, approving the appointment also makes him the board’s treasurer. Draft minutes show the regents voted unanimously on Oct. 9 that the chief auditor reports to the board through its Audit & Compliance Committee and to the board’s treasurer administratively. The university’s Nov. 10 announcement lists Compliance among the units in his division. No document connects these facts or gives a reason for the October change. Read here in machine summary.",
+     "why": "Read together, the documents put the compliance office in his division and the chief auditor’s administrative reporting under the treasurer’s office he would hold.",
+     "url": "https://regents.umn.edu/sites/regents.umn.edu/files/2026-12/docket-fin-dec2026.pdf",
+     "link_label": "Read the docket",
+     "landscape": {
+      "tag": "report",
+      "t": "f6",
+      "t2": "f4",
+      "src_short": "UMN Regents · Dec 10",
+      "gloss": "F&O docket (docket-fin-dec2026.pdf) Consent Report p. 37, pp. 55–62: $775,000, Dec. 31, 2026–Dec. 31, 2031; Bylaws Art. III §C.5 treasurer on appointment; Oct. 9, 2026 amendment in DRAFT minutes, Dec. board docket pp. 22–24, no effective date, prior administrative line not established; Nov. 10 release browser-verbatim; link between treasurer, auditor line and compliance is not stated in any document; officer not named on the card; fetch-layer PDFs, Opus V1 Dec. 5",
+      "img": null
+     }
+    },
+    {
+     "tag_class": "tag-risk",
+     "tag_label": "Report",
+     "headline": "UT System regents’ audit book: 160 of 454 findings rated high; 43% of fixes for serious findings met their original deadline",
+     "source": "University of Texas System Board of Regents · meeting November 18, 2026",
+     "summary": "The University of Texas System’s internal auditors issued 216 reports in fiscal 2026 containing 454 findings, according to the agenda book for the regents’ Nov. 18 audit committee meeting. None was rated at the top level, Priority; 160 were rated High, 251 Medium and 43 Low. The book reports that 43% of the action plans for Priority and High findings were carried out by their original due date; it does not say how many plans that covers. The compliance office’s priorities for fiscal 2027 include revising its hotline and investigations program. The item was for discussion only, and no minutes are posted. The book was read here in machine summary.",
+     "why": "The book shows what one large public system’s regents are given: findings by severity, and a measure of whether management fixed them on schedule.",
+     "url": "https://www.utsystem.edu/board-of-regents/meetings/board-meeting-2026-11-18",
+     "link_label": "Read the meeting page",
+     "landscape": {
+      "tag": "report",
+      "t": "f6",
+      "t2": "f4",
+      "src_short": "UT System Regents · Nov 18",
+      "gloss": "ACRMC agenda book pp. 78–102 (11-2026ACRMCpp78-102.pdf), fetch-layer; 216 reports, 454 observations (0/160/251/43); 43% implementation of Priority/High action plans by original date, no denominator; ‘High’ undefined; five areas are a Top Five selection (103 of 160); Report/Discussion only; posting date not shown, likely before Nov. 18 (aged; editor override Dec. 7); nothing UT Austin-specific; Opus V3 Dec. 5",
+      "img": null
+     }
+    }
+   ]
+  },
+  {
+   "id": "field",
+   "title": "The Field",
+   "pill": "The\nField",
+   "cards": [
+    {
+     "tag_class": "tag-field",
+     "tag_label": "Study",
+     "headline": "A 120-day decoy test: most chatbots skip pages that refuse AI from day one, but later refusals barely register within four weeks",
+     "source": "arXiv · December 3, 2026",
+     "summary": "European university and government researchers published 24 fake researcher web pages and asked six AI chatbot services about them daily for 120 days. Some pages carried robots.txt instructions, a file telling automated programs to stay out; obeying it is voluntary. When the instruction was there from the start, OpenAI, Anthropic, Gemini and Perplexity almost never returned the pages’ content; Grok returned it in 593 of 1,191 tries, and Mistral returned nothing either way. When the instruction was added later, most services changed little over four weeks; only Gemini dropped markedly. Server logs suggest why: the program that reads the instruction is often not the one that fetches the page. The preprint is not peer reviewed.",
+     "why": "The audit shows a stated rule being read by one part of a system and not applied by the part that acts, with server logs as the evidence.",
+     "url": "https://arxiv.org/abs/2612.05667",
+     "link_label": "Read the paper",
+     "landscape": {
+      "tag": "study",
+      "t": "f3",
+      "t2": "f1",
+      "src_short": "arXiv · Dec 3",
+      "gloss": "arXiv 2612.05667 v1, Dec. 3, 2026, no Comments field; Hartmann, Asghari, Berendt, Noroozian (Weizenbaum Institute, TU Berlin, KU Leuven, EC Joint Research Centre); 51,302 of 69,185 probes successful; T1: OpenAI 0/2,376, Gemini 1/1,323, Perplexity 3/2,376, Anthropic 13/960, Grok 593/1,191; withdrawal: Gemini DiD −29.9 points, others under five; code and data promised, not released; MAKER DISCLOSURE: Anthropic is an audited service and this session’s models are Anthropic’s; browser-verbatim full text, Opus V3 Dec. 5",
+      "img": null
+     }
+    }
+   ]
+  },
+  {
+   "id": "cache",
+   "title": "The Cache",
+   "pill": "The\nCache",
+   "cards": [
+    {
+     "tag_class": "tag-cache",
+     "tag_label": "Study",
+     "headline": "Isotopes trace the blue azurite spheres found at early Ancestral Pueblo sites to Utah’s Lisbon Valley",
+     "source": "Journal of Archaeological Science: Reports · December 2026 issue",
+     "summary": "Azurite, a blue copper mineral, turns up at early Ancestral Pueblo sites across the Four Corners as round balls, usually unworked and sometimes cached; one Utah pit held 196 pieces. A new study is the first published attempt to trace the Southwest’s azurite. Researchers measured lead and strontium isotopes, chemical signatures that differ by ore deposit, in 12 specimens, most dated A.D. 500 to 900. According to the abstract, 10 matched Lisbon Valley, Utah, including every sphere; two irregular pieces matched New Mexico’s Zuni Mountains. Lisbon Valley is the only source of such spheres with reported evidence of ancient mining. Blue-green, the authors note, is tied in Pueblo life to water, sky and farming.",
+     "why": "The spheres were mostly left unworked, and the sourcing split by shape: round pieces from Utah, irregular ones from New Mexico.",
+     "url": "https://www.sciencedirect.com/science/article/pii/S2352409X26005237",
+     "link_label": "Read the paper",
+     "landscape": {
+      "tag": "study",
+      "t": "curious",
+      "t2": null,
+      "src_short": "J. Archaeol. Sci. Reports · Sep 2026",
+      "gloss": "Schleher, Thibodeau, Mathur, Till, ‘Spheres of Blue,’ J. Archaeol. Sci. Rep. 76, 106088, doi 10.1016/j.jasrep.2026.106088; online about Sept. 17–23, 2026 (outside the 60-day clock; editor override Dec. 7); introduction and Table 1 supplied by the editor from the article page; 10-of-12 result from the abstract as indexed (OpenAlex, fetch-layer), not yet read on the page; no tribal consultation reported as done",
+      "img": null
+     }
+    }
+   ]
+  }
+ ]
+}
