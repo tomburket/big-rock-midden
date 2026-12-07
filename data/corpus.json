@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "current_edition": 11,
+ "current_edition": 12,
  "edition_dates": {
   "1": "August 15",
   "2": "August 21",
@@ -12,7 +12,8 @@
   "8": "October 2",
   "9": "October 9",
   "10": "October 30",
-  "11": "November 18"
+  "11": "November 18",
+  "12": "December 7"
  },
  "active_threads": [
   "f1",
@@ -1440,6 +1441,148 @@
    "t": "curious",
    "s": "NTSB MIR-26-32 (report dated Oct. 7, released Oct. 27): NOAA GLERL SeaTrac SP-48 USV and Prestige 450, Lake Erie, Aug. 10, 2024; probable cause: inadequate perceptibility and lack of active monitoring given configuration, mode and level of autonomy; “adapted hold” mode, 150-foot radius; six recommendations; USV total loss $186,000",
    "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/MIR2632.pdf",
+   "img": null
+  },
+  {
+   "id": "e12c1",
+   "ed": 12,
+   "sec": "Enforcement and Rulemaking",
+   "tag": "policy",
+   "h": "HHS finalizes HIPAA changes: 15 days to answer a patient’s records request, posted fee schedules, and compliance by July 19, 2027",
+   "src": "Federal Register · Nov 19",
+   "t": "f6",
+   "t2": "f2",
+   "s": "91 FR 74848, FR Doc. 2026-23429, RIN 0945-AA00, HHS OCR; filed Nov. 16, published Nov. 19; effective Jan. 19, 2027, compliance July 19, 2027 as printed (alerts printing Jan. 18/July 17 are wrong); 45 CFR 164.532(e) BAA deemed compliance to Jan. 18, 2028; minimum-necessary exception NOT finalized; browser-verbatim, Opus V2 Dec. 5",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23429.htm",
+   "img": null
+  },
+  {
+   "id": "e12c2",
+   "ed": 12,
+   "sec": "Enforcement and Rulemaking",
+   "tag": "policy",
+   "h": "HUD opens Fair Housing Act investigations into student housing at 28 colleges, four of them in the Big Ten",
+   "src": "HUD · Dec 3",
+   "t": "f6",
+   "t2": "f2",
+   "s": "HUD No. 26-102, Dec. 3, 2026; 28 listed (counted); Office of Special Investigations examines, FHEO may file complaints; basis stated only as Fair Housing Act; Big Ten membership is ours, not HUD’s; UMN July 2026 inquiry per Fox News Jul. 16 and Just the News Jul. 25 only, HUD notice unread; browser-verbatim, Opus V2 Dec. 5",
+   "url": "https://www.hud.gov/news/hud-no-26-102",
+   "img": null
+  },
+  {
+   "id": "e12c3",
+   "ed": 12,
+   "sec": "Enforcement and Rulemaking",
+   "tag": "policy",
+   "h": "Education Department withdraws 108 more guidance documents, including four on race in college admissions, and names no replacements",
+   "src": "Federal Register · Dec 4",
+   "t": "f6",
+   "t2": "f2",
+   "s": "91 FR 79690, FR Doc. 2026-24677, Office of the Secretary; 118 = Table 1 (10, rescinded earlier) + Table 2 (108); postsecondary race items 1979, 1994 (cite SFFA and E.O. 14173), 2003 (Parents Involved, SFFA), 2008 (Fisher, SFFA); different document and issuer from the Oct. 23 DOJ/ED notice (e10c7); browser-verbatim, Opus V2 Dec. 5",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-04/html/2026-24677.htm",
+   "img": null
+  },
+  {
+   "id": "e12c4",
+   "ed": 12,
+   "sec": "Enforcement and Rulemaking",
+   "tag": "policy",
+   "h": "Education and State urge university presidents and boards to audit ties to entities on 10 federal watchlists; nothing is required",
+   "src": "Federal Student Aid · Nov 17",
+   "t": "f6",
+   "t2": "f2",
+   "s": "FSA GENERAL-26-72, posted Nov. 17, 2026 (aged two days; editor override Dec. 7); announcement browser-verbatim; letter PDF fetch-layer only: urges/encourages, no requirement, no deadline; Section 117 totals $9,069,549,356.65 (periods ending Jan. 31 and Jul. 31, 2026), $67,359,686.72 from watchlisted counterparties; Opus V2 Dec. 5",
+   "url": "https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-11-17/joint-letter-regarding-protection-americas-university-based-research-enterprise-foreign-interference",
+   "img": null
+  },
+  {
+   "id": "e12c5",
+   "ed": 12,
+   "sec": "Enforcement and Rulemaking",
+   "tag": "policy",
+   "h": "The college sports bill the House takes up this week would require a health and safety officer independent of athletics",
+   "src": "Congress · Dec 9",
+   "t": "f6",
+   "t2": "f2",
+   "s": "S. 4668, engrossed in Senate Sept. 28, 2026 (Roll Call 250, 77–22); Secs. 104, 106, 107 browser-verbatim, Sec. 119 fetch-layer, Titles II–III unread; House: held at desk Oct. 5; Rules Committee Print 119-42 unread; Majority Leader schedule week of Dec. 7 lists it pursuant to a rule Dec. 9 and balance of week; Rules Committee pages read in the browser Dec. 7: no meeting scheduled, no rule; 37 amendment entries, one withdrawn; Opus V4 Dec. 5; RE-READ ON SHIP DAY",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4668",
+   "img": null
+  },
+  {
+   "id": "e12c6",
+   "ed": 12,
+   "sec": "Enforcement and Rulemaking",
+   "tag": "ruling",
+   "h": "A device maker’s $53 million kickback settlement describes research grants and royalty payments to research hospitals and their physicians",
+   "src": "Justice Department · Nov 30",
+   "t": "f6",
+   "t2": "f2",
+   "s": "DOJ release 26-1418, Nov. 30, 2026 (browser-verbatim); U.S. ex rel. Browning v. Karl Storz, No. 2:20-08730 (D.N.J.); $46,350,538.76 federal, $6,649,461.24 states; relators’ $8.75M share comes out of the $53M; Anti-Kickback Statute; allegations only; agreement PDF justice.gov/opa/media/1474691/dl fetch-layer (Recital E); relators not named; Opus V3 Dec. 5",
+   "url": "https://www.justice.gov/opa/pr/medical-device-company-pay-53m-resolve-false-claims-act-allegations-relating-improper",
+   "img": null
+  },
+  {
+   "id": "e12c7",
+   "ed": 12,
+   "sec": "Risk and Governance",
+   "tag": "report",
+   "h": "University of Minnesota regents get the annual compliance report Dec. 10: 1,248 reports in fiscal 2026, a privacy chief planned for 2027",
+   "src": "UMN Regents · Dec 10",
+   "t": "f6",
+   "t2": "f4",
+   "s": "Audit & Compliance docket (docket-aud-dec2026.pdf) pp. 111–127, Discussion only, annual; UReports 312 FY25, 348 FY26; central-office reports 900 (EO/Title IX 797); 1,248 is the docket’s ‘Total Reports’; corrective actions 6/44/10, population not stated; CPO and HIPAA office move are ‘Coming in 2027’ slide bullets; CLA opinion unmodified, single audit in process; presenter holds a compliance role, not named; fetch-layer PDF, Opus V1 Dec. 5; no coverage found",
+   "url": "https://regents.umn.edu/sites/regents.umn.edu/files/2026-12/docket-aud-dec2026.pdf",
+   "img": null
+  },
+  {
+   "id": "e12c8",
+   "ed": 12,
+   "sec": "Risk and Governance",
+   "tag": "report",
+   "h": "Minnesota regents take up the finance chief’s contract Dec. 10; approval makes him treasurer, to whom the chief auditor now reports administratively",
+   "src": "UMN Regents · Dec 10",
+   "t": "f6",
+   "t2": "f4",
+   "s": "F&O docket (docket-fin-dec2026.pdf) Consent Report p. 37, pp. 55–62: $775,000, Dec. 31, 2026–Dec. 31, 2031; Bylaws Art. III §C.5 treasurer on appointment; Oct. 9, 2026 amendment in DRAFT minutes, Dec. board docket pp. 22–24, no effective date, prior administrative line not established; Nov. 10 release browser-verbatim; link between treasurer, auditor line and compliance is not stated in any document; officer not named on the card; fetch-layer PDFs, Opus V1 Dec. 5",
+   "url": "https://regents.umn.edu/sites/regents.umn.edu/files/2026-12/docket-fin-dec2026.pdf",
+   "img": null
+  },
+  {
+   "id": "e12c9",
+   "ed": 12,
+   "sec": "Risk and Governance",
+   "tag": "report",
+   "h": "UT System regents’ audit book: 160 of 454 findings rated high; 43% of fixes for serious findings met their original deadline",
+   "src": "UT System Regents · Nov 18",
+   "t": "f6",
+   "t2": "f4",
+   "s": "ACRMC agenda book pp. 78–102 (11-2026ACRMCpp78-102.pdf), fetch-layer; 216 reports, 454 observations (0/160/251/43); 43% implementation of Priority/High action plans by original date, no denominator; ‘High’ undefined; five areas are a Top Five selection (103 of 160); Report/Discussion only; posting date not shown, likely before Nov. 18 (aged; editor override Dec. 7); nothing UT Austin-specific; Opus V3 Dec. 5",
+   "url": "https://www.utsystem.edu/board-of-regents/meetings/board-meeting-2026-11-18",
+   "img": null
+  },
+  {
+   "id": "e12c10",
+   "ed": 12,
+   "sec": "The Field",
+   "tag": "study",
+   "h": "A 120-day decoy test: most chatbots skip pages that refuse AI from day one, but later refusals barely register within four weeks",
+   "src": "arXiv · Dec 3",
+   "t": "f3",
+   "t2": "f1",
+   "s": "arXiv 2612.05667 v1, Dec. 3, 2026, no Comments field; Hartmann, Asghari, Berendt, Noroozian (Weizenbaum Institute, TU Berlin, KU Leuven, EC Joint Research Centre); 51,302 of 69,185 probes successful; T1: OpenAI 0/2,376, Gemini 1/1,323, Perplexity 3/2,376, Anthropic 13/960, Grok 593/1,191; withdrawal: Gemini DiD −29.9 points, others under five; code and data promised, not released; MAKER DISCLOSURE: Anthropic is an audited service and this session’s models are Anthropic’s; browser-verbatim full text, Opus V3 Dec. 5",
+   "url": "https://arxiv.org/abs/2612.05667",
+   "img": null
+  },
+  {
+   "id": "e12c11",
+   "ed": 12,
+   "sec": "The Cache",
+   "tag": "study",
+   "h": "Isotopes trace the blue azurite spheres found at early Ancestral Pueblo sites to Utah’s Lisbon Valley",
+   "src": "J. Archaeol. Sci. Reports · Sep 2026",
+   "t": "curious",
+   "s": "Schleher, Thibodeau, Mathur, Till, ‘Spheres of Blue,’ J. Archaeol. Sci. Rep. 76, 106088, doi 10.1016/j.jasrep.2026.106088; online about Sept. 17–23, 2026 (outside the 60-day clock; editor override Dec. 7); introduction and Table 1 supplied by the editor from the article page; 10-of-12 result from the abstract as indexed (OpenAlex, fetch-layer), not yet read on the page; no tribal consultation reported as done",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2352409X26005237",
    "img": null
   }
  ]
