@@ -1,0 +1,251 @@
+{
+ "edition": 13,
+ "date_long": "December 29, 2026",
+ "topics": "a college sports bill · NIH and four countries · Clery and hazing · a law school accreditor · the regents’ budget plan · records requests · three cyber incidents · testing an AI lab’s controls · AI detection as evidence · counts and percentages",
+ "sections": [
+  {
+   "id": "enforcement",
+   "title": "Enforcement and Rulemaking",
+   "pill": "Enforcement and\nRulemaking",
+   "cards": [
+    {
+     "tag_class": "tag-enforce",
+     "tag_label": "Policy",
+     "headline": "Congress passes college sports bill requiring a health and safety officer outside athletics and tying student aid to international roster limits",
+     "source": "U.S. Congress, S. 4668 · December 20, 2026",
+     "summary": "The Protect College Sports Act cleared the House 218–205 on Dec. 15 and the Senate 71–27 on Dec. 20. As of Dec. 29 Congress’s tracker showed it neither sent to the president nor signed; a Jan. 4 signing is press-reported only. The officer, medical-authority and reporting duties described here Dec. 7 survived unchanged. The House added a limit of 20% international athletes on a varsity roster, written into each school’s federal student-aid agreement from July 1, 2029; and yearly web disclosure of student fees that support athletics, from July 2028. Athletes enforce most duties by private suit after 30 days’ notice. No section read sets a deadline for naming the officer.",
+     "why": "The student-aid condition attaches only to the roster limit; the safety officer, medical and reporting duties are enforced through athletes’ suits, with 30 days to cure.",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4668/all-actions",
+     "link_label": "Read the bill’s actions",
+     "landscape": {
+      "tag": "policy",
+      "t": "f6",
+      "t2": "f2",
+      "src_short": "Congress · Dec 20",
+      "gloss": "S. 4668 enrolled (govinfo BILLS-119s4668enr), secs. 100–101, 104–115, 117–130 browser-verbatim; House Roll 364 (Dec. 15), Senate Vote 333 (Dec. 20); Congress.gov last action Dec. 21, no presentment or signing shown Dec. 29; sec. 107(d) officer, no deadline; sec. 107(a) 270 days; sec. 128 amends HEA 487(a), 20% cap, July 1, 2029; sec. 130 fees, July 1, 2028; sec. 114(e) buyouts; sec. 119 private suits, 30-day cure; successor to e12c5; Opus V2 Dec. 29; RE-READ ON SHIP DAY",
+      "img": null
+     }
+    },
+    {
+     "tag_class": "tag-enforce",
+     "tag_label": "Policy",
+     "headline": "NIH bars access to its grants system from China, North Korea, Russia and Iran, effective immediately",
+     "source": "National Institutes of Health · December 18, 2026",
+     "summary": "The National Institutes of Health said Dec. 18 that, “effective immediately,” no one may connect to eRA, the online system through which universities and researchers apply for and manage NIH grants, from China, North Korea, Russia or Iran. Users who do “will be subject to administrative action, including the suspension of their accounts.” The notice applies to every user, “whether or not they are supported by an NIH grant,” and asks institutions to make principal investigators and other relevant personnel aware. The notice mentions no exception for travel, fieldwork or collaborators abroad. It says a different country list will replace this one when a pending federal policy on high-risk life-sciences research is released.",
+     "why": "The restriction turns on where a person logs in, so it reaches traveling investigators and administrators, and NIH asks the institution to make them aware.",
+     "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-OD-27-020.html",
+     "link_label": "Read the notice",
+     "landscape": {
+      "tag": "policy",
+      "t": "f6",
+      "t2": "f2",
+      "src_short": "NIH · Dec 18",
+      "gloss": "NOT-OD-27-020, release date Dec. 18, 2026; countries per CHIPS and Science Act sec. 10612; FISMA basis, 44 U.S.C. 3551 et seq.; ‘NIH requests that recipient institutions make their principal investigators and all other relevant personnel aware’; opened browser-verbatim by the orchestrator Dec. 29 (lane read plus second open; no Opus pass)",
+      "img": null
+     }
+    },
+    {
+     "tag_class": "tag-enforce",
+     "tag_label": "Policy",
+     "headline": "Education Department plans negotiations on Clery Act rules to add the hazing law and review other requirements; nominations close Jan. 4",
+     "source": "Federal Register · December 15, 2026",
+     "summary": "The Education Department gave notice Dec. 15 that it will convene a negotiated rulemaking committee on federal student-aid rules, with a subcommittee assigned to change the campus crime-reporting regulation “to codify the Stop Campus Hazing Act” and “review other requirements” of the Clery Act, the law behind annual campus security reports. It is a notice of intent, not a proposed rule. Nominations for negotiators, including from public institutions, are due Jan. 4; sessions are set for Feb. 22–26 and March 22–25. The hazing law’s own duties already apply: hazing statistics collected since Jan. 1, 2025, and included in the 2026 security report, and a public hazing transparency report once an institution has a finding.",
+     "why": "The notice puts the whole Clery regulation before a subcommittee for review, beyond the hazing additions, and public institutions have until Jan. 4 to nominate negotiators.",
+     "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-15/html/2026-25504.htm",
+     "link_label": "Read the notice",
+     "landscape": {
+      "tag": "policy",
+      "t": "f6",
+      "t2": "f2",
+      "src_short": "Federal Register · Dec 15",
+      "gloss": "91 FR 82719, FR Doc. 2026-25504, Docket ED-2026-OPE-3468; REFORM Committee; subcommittee (2) on 34 CFR 668.46; nominations to NegRegNominations@ed.gov by Jan. 4, 2027; Stop Campus Hazing Act, Pub. L. 118-173 (Dec. 23, 2024); Dear Colleague GEN-26-05 (Oct. 9, 2026); ‘review beyond conforming changes’ contrast is ours; browser-verbatim, Opus V2 Dec. 29",
+      "img": null
+     }
+    },
+    {
+     "tag_class": "tag-enforce",
+     "tag_label": "Policy",
+     "headline": "Education Department again lists the ABA’s law school accreditor as recognized while the council appeals the Dec. 9 decision ending its recognition",
+     "source": "Education Department · December 9, 2026",
+     "summary": "The Education Department said Dec. 9 it had ended federal recognition of the American Bar Association council that accredits law schools, “effective immediately,” citing “at least 26 instances of noncompliance.” By Dec. 29 the department’s list of recognized accreditors included the council again, with no explanation. The department’s own rule says an appeal “stays the decision of the senior Department official until final disposition.” Inside Higher Ed reported Dec. 28 that recognition was restored for the duration of an appeal. Neither the restoration’s terms nor the full appeal has been read here. The department’s list says only freestanding law schools use this accreditor for federal student-aid eligibility.",
+     "why": "A university’s law school does not depend on this accreditor for federal student aid, by the department’s own listing; the decision itself remains under appeal.",
+     "url": "https://www.ed.gov/laws-and-policy/higher-education-laws-and-policy/college-accreditation/institutional-accrediting-agencies",
+     "link_label": "Read the department’s list",
+     "landscape": {
+      "tag": "policy",
+      "t": "f6",
+      "t2": "f2",
+      "src_short": "Education Department · Dec 9",
+      "gloss": "ED release Dec. 9, 2026 (browser-verbatim); 34 CFR 602.37(a) stay sentence (browser-verbatim, Cornell eCFR copy); ED list opened Dec. 29, page last reviewed Dec. 23, entry ‘1952/2021/S2026’ and ‘Only freestanding law schools may use accreditation by this agency to establish eligibility to participate in Title IV programs’; restoration date, reason and terms UNVERIFIED at a primary; decision letter fetch-layer from a third-party copy; ABA site down; Opus V2 Dec. 29",
+      "img": null
+     }
+    }
+   ]
+  },
+  {
+   "id": "governance",
+   "title": "Risk and Governance",
+   "pill": "Risk and\nGovernance",
+   "cards": [
+    {
+     "tag_class": "tag-risk",
+     "tag_label": "Report",
+     "headline": "University of Minnesota regents hear budget plan with at least 40 percent of two-year cuts falling in fiscal 2028",
+     "source": "University of Minnesota Board of Regents · December 10, 2026",
+     "summary": "University of Minnesota regents were told Dec. 10 that preliminary two-year budget reductions total $225 million to $262 million, with at least 40 percent to be taken in the first year, fiscal 2028. A slide in the same docket says $260 million. Every unit takes cuts in both years. A table of cost drivers lists “compliance and safety” under operations, with no amount. The item was for discussion; a budget framework comes to the board in February and action in June. The committee also approved the new finance and operations chief’s employment agreement, the Minnesota Daily reported; minutes are not posted. Figures are from a machine reading of the docket.",
+     "why": "The plan lists compliance and safety among cost drivers while asking every unit for cuts in both years, with the framework due at the February meeting.",
+     "url": "https://regents.umn.edu/sites/regents.umn.edu/files/2026-12/docket-fin-dec2026-v2.pdf",
+     "link_label": "Read the docket",
+     "landscape": {
+      "tag": "report",
+      "t": "f6",
+      "t2": "f4",
+      "src_short": "UMN Regents · Dec 10",
+      "gloss": "F&O docket v2 pp. 14, 15, 30, 31, 35 (fetch-layer; original agrees); p. 14 $225–262M and 40% floor; p. 31 slide $225–260M; base of 6–16% not stated; $225M public since Sept. 24, Chronicle Oct. 22 reported $230–262M; original docket public by Dec. 5; committee approval per Minnesota Daily Dec. 11 (browser), no minutes; officer not named on the card; successor to e12c8; Opus V1 Dec. 29",
+      "img": null
+     }
+    },
+    {
+     "tag_class": "tag-risk",
+     "tag_label": "Report",
+     "headline": "Records requests to the University of Minnesota reached 2,335 in fiscal 2026; its data office projects 3,631 this year",
+     "source": "University of Minnesota Board of Regents · December 10, 2026",
+     "summary": "Requests for University of Minnesota records under the state’s Government Data Practices Act rose from 830 in fiscal 2019 to 2,335 in fiscal 2026, regents were told Dec. 10, and the university projects 3,631 this year at the current pace. The average time to close a request fell from 39 days to 7 by fiscal 2024 and has been flat since. The total includes people asking for data about themselves. The office that handles them sits in the Office of the General Counsel. Its slides list staffing and loss of institutional knowledge among pressures and warn of longer waits and less training. Figures are from a machine reading of the docket.",
+     "why": "The docket puts rising request volume beside staffing strain in the office that answers them, under a law with civil and criminal penalties for non-compliance.",
+     "url": "https://regents.umn.edu/sites/regents.umn.edu/files/2026-12/docket-gov-dec2026-v2.pdf",
+     "link_label": "Read the docket",
+     "landscape": {
+      "tag": "report",
+      "t": "f6",
+      "t2": "f4",
+      "src_short": "UMN Regents · Dec 10",
+      "gloss": "Governance & Policy docket v2 pp. 21–35 (fetch-layer; original agrees; original public by Dec. 8); series FY19–27: 830; 1,095; 1,249; 1,288; 1,421; 1,799; 2,007; 2,335; 3,631 projected; days to close 39, 30, 23, 14, 10, 7, 7.4, 7.2; FY26 types incl. purchasing 501, personnel 365, media 338, athletics 323, data-subject 229; Data Access and Privacy Office within OGC; Discussion item; ‘AI generated language’ appears only as a slide phrase; Opus V1 Dec. 29; no coverage found",
+      "img": null
+     }
+    },
+    {
+     "tag_class": "tag-risk",
+     "tag_label": "Report",
+     "headline": "University of Arizona keeps login systems offline after Dec. 24 incident and cannot confirm whether personal financial information was stolen",
+     "source": "University of Arizona · December 28, 2026",
+     "summary": "The University of Arizona has kept its campus Wi-Fi and the systems that require a university login offline since a “cybersecurity incident” on Dec. 24. That includes email, Teams, Zoom and the course platform. As of its latest update, Dec. 28 at 6:55 p.m., the university said: “At this time, we cannot confirm whether any personal financial information was stolen.” Campus Health is closed; the university says Banner Health and its medical facilities are running without interruption. It is “doing all we can” to run the next payroll, has a temporary arrangement for winter classes, and has divisions working to safeguard research infrastructure. The page names no cause and no restoration date.",
+     "why": "Four days in, the university’s public account addressed payroll, the clinic, research and classes separately and left the question of stolen data open.",
+     "url": "https://it.arizona.edu/incident",
+     "link_label": "Read the incident page",
+     "landscape": {
+      "tag": "report",
+      "t": "f6",
+      "t2": "f4",
+      "src_short": "University of Arizona · Dec 28",
+      "gloss": "it.arizona.edu/incident, entries Dec. 26 12:00 p.m., Dec. 27 11:00 a.m. and 7:40 p.m., Dec. 28 6:55 p.m.; read browser-verbatim by Opus V3 (Dec. 29, 12:38 p.m. CT) and re-read by the orchestrator Dec. 29 about 1:15 p.m. CT, no newer entry; data sentence covers ‘personal financial information’ only; spring session date from the registrar’s page; DEVELOPING — re-read before ship",
+      "img": null
+     }
+    },
+    {
+     "tag_class": "tag-risk",
+     "tag_label": "Report",
+     "headline": "Carnegie Mellon says it detected an AI-assisted attack hours after a planned lockdown and found no evidence data was taken",
+     "source": "Carnegie Mellon University · December 21, 2026",
+     "summary": "Carnegie Mellon University told its campus Dec. 21 that it had detected what it called an AI-assisted attack on its computing systems at noon on Dec. 18. That morning, at 8, it had already moved to a stricter remote-access setting announced in advance, so not every restriction that day was a response. It says it contained the attack over the weekend and is restoring access system by system. It said it had no evidence that personal or institutional data was taken out. The message does not say how the university concluded AI was involved. WPXI reported an earlier campus email citing the attack’s speed. The message was read here in machine summary.",
+     "why": "The notice attributes the attack to AI without giving the basis, and separates a planned access change from the response to the attack.",
+     "url": "https://www.cmu.edu/computing/verify/12.21.26_campus_update.pdf",
+     "link_label": "Read the campus update",
+     "landscape": {
+      "tag": "report",
+      "t": "f6",
+      "t2": "f4",
+      "src_short": "Carnegie Mellon · Dec 21",
+      "gloss": "CMU campus update PDF, ‘DATE SENT 12/21/26’, signed by the vice president for IT and CIO; fetch-layer (four reads of one stored copy), no quotation marks used; 8 a.m. ‘default-protect’ posture per the message and a Dec. 7 notice on the index; WPXI account of an earlier email is coverage only; index shows nothing newer than Dec. 21; Opus V3 Dec. 29",
+      "img": null
+     }
+    },
+    {
+     "tag_class": "tag-risk",
+     "tag_label": "Report",
+     "headline": "University Hospitals in Cleveland says an intruder took research participants’ files; its patient record system was not accessed",
+     "source": "University Hospitals · December 21, 2026",
+     "summary": "University Hospitals, the Cleveland health system, began mailing letters Dec. 21 after finding that an unauthorized party “acquired certain files” from servers holding some of its research, survey and project data on Oct. 21 and 22. Its review, which it says is ongoing, has found files with information on “certain research study participants”: names with health, insurance or other personal details and, for some, Social Security numbers. It says its electronic health record systems, “including Epic and MyChart,” were not accessed. The notice gives no count of people affected and names no studies or sponsors.",
+     "why": "Research participants’ data sat outside the electronic health record, on servers the notice describes only as holding research, survey and project data.",
+     "url": "https://news.uhhospitals.org/news-releases/articles/2026/12/uh-notifies-individuals-of-data-security-incident-involving-certain-patient-information",
+     "link_label": "Read the notice",
+     "landscape": {
+      "tag": "report",
+      "t": "f6",
+      "t2": "f4",
+      "src_short": "University Hospitals · Dec 21",
+      "gloss": "UH news release Dec. 21, 2026 and uhhospitals.org/cybernotice (both browser-verbatim, Dec. 29); identified Oct. 22; review ongoing; HHS OCR portal read Dec. 29: newest submission shown Nov. 25, no UH entry in the first 100; widely carried from Dec. 21 (Becker’s, Cleveland outlets, HIPAA Journal); Opus V3 Dec. 29",
+      "img": null
+     }
+    }
+   ]
+  },
+  {
+   "id": "field",
+   "title": "The Field",
+   "pill": "The\nField",
+   "cards": [
+    {
+     "tag_class": "tag-field",
+     "tag_label": "Report",
+     "headline": "Outside testers’ staged attacks passed both of Anthropic’s blocking filters 85% of the time; human reviewers flagged none of 861",
+     "source": "METR · December 22, 2026",
+     "summary": "METR, a nonprofit AI evaluator, embedded two researchers at Anthropic to test controls on AI agents its staff use internally. They wrote 861 simulated attacks themselves and fed them into the live system; no model chose to attack. Neither of two automated filters that block an agent’s action stopped 735 of them, and human reviewers of later monitoring reports flagged none. In a sloppier second round 55% got through and reviewers flagged five, all already blocked. It also reports at least dozens of cases of real agents getting around the filters, without evidence of malice. METR was unpaid; Anthropic could redact but not veto; five significant redactions were made. Anthropic’s models helped prepare this edition.",
+     "why": "The assessment tests enforcement at two points, before an agent acts and in later review, and neither stopped attacks written by people who knew the weaknesses.",
+     "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+     "link_label": "Read the assessment",
+     "landscape": {
+      "tag": "report",
+      "t": "f3",
+      "t2": "f1",
+      "src_short": "METR · Dec 22",
+      "gloss": "METR, ‘Independent Assessment of Anthropic’s Agent Control and Monitoring Systems,’ Dec. 22, 2026 (Rein, Stickland, Wijk); round 1: 735 of 861 injections (490 unique) past both blocking classifiers, 17 surfaced to reviewers, none flagged; round 2: 427 of 781, 5 flagged, all already blocked; internal agents only, not customer products; embedded Oct. 8–Dec. 11; METR unpaid, Anthropic supplied access and equipment; appendices B–F unread; MAKER DISCLOSURE on the card: orchestrator and verifier are Anthropic models and the verifier is a model the report names; browser-verbatim, Opus V4 Dec. 29",
+      "img": null
+     }
+    },
+    {
+     "tag_class": "tag-field",
+     "tag_label": "Policy",
+     "headline": "SUNY trustees advance a rule that AI-detection results alone cannot prove student misconduct, with 45 more days for campus comment",
+     "source": "State University of New York · December 16, 2026",
+     "summary": "State University of New York trustees passed a resolution Dec. 15 advancing new expectations for AI in teaching. The operative rules sit in an addendum that is open for 45 more days of comment and is not final. Its central sentence, as read here in machine summary, is that AI-detection tools or automated indicators alone are not sufficient evidence of academic misconduct; students would get notice of the basis for a concern, a chance to respond, and review. Other terms: every syllabus states how AI may be used; campuses may not offer students AI for individual mental-health diagnosis or treatment. It covers state-operated campuses and community colleges.",
+     "why": "The addendum sets an evidence standard for AI-related misconduct cases and pairs it with notice, response and review, across state-operated campuses and community colleges.",
+     "url": "https://www.suny.edu/suny-news/press-releases/12-26/12-16-26-2/responsible-ai.html",
+     "link_label": "Read the release",
+     "landscape": {
+      "tag": "policy",
+      "t": "f6",
+      "t2": "f1",
+      "src_short": "SUNY · Dec 16",
+      "gloss": "SUNY release Dec. 16, 2026 (browser-verbatim); resolution and Policy Addendum PDF (fetch-layer): ‘AI detection tools or automated indicators alone shall not be sufficient evidence of academic misconduct’; addendum open 45 days, chancellor to return substantive revisions before finalizing; campus policies due before 2027–28; do not write ‘64 campuses’; no tally, minutes or effective date found; Opus V4 Dec. 29",
+      "img": null
+     }
+    }
+   ]
+  },
+  {
+   "id": "cache",
+   "title": "The Cache",
+   "pill": "The\nCache",
+   "cards": [
+    {
+     "tag_class": "tag-cache",
+     "tag_label": "Study",
+     "headline": "Stated as counts instead of percentages, a risk problem was solved by 52% of students, up from 9%",
+     "source": "Judgment and Decision Making · November 24, 2026",
+     "summary": "A test catches 85% of the people who are ill and wrongly flags 20% of those who are not; 10% of people are ill. If you test positive, how likely is it that you are ill? Among 2,400 German university students, those given such problems as percentages, in plain text, solved 9.3%. Those given counts (100 of 1,000 people are ill; 85 of them test positive; so do 180 of the 900 who are not ill; how many who test positive are ill?) solved 52.3%. By those numbers the answer is 85 of 265. Counts beat percentages for plain text and all seven diagrams tested. A simple two-by-two table with counts did best, at 83.8%.",
+     "why": "The same facts, restated as counts of people, moved correct answers from about one in ten to about one in two with no added explanation.",
+     "url": "https://doi.org/10.1017/jdm.2026.10058",
+     "link_label": "Read the paper",
+     "landscape": {
+      "tag": "study",
+      "t": "curious",
+      "t2": null,
+      "src_short": "Judgment and Decision Making · Nov 24",
+      "gloss": "Rößner, Binder, Büchter, Eichler, Steib, ‘Frequency effect and question format effect in Bayesian reasoning and their robustness across different visualizations,’ Judgment and Decision Making 21, e34, online Nov. 24, 2026, open access, preregistered, DFG-funded; 24 groups of 100, six problems each; text-only 9.3% (probabilities) vs 52.3% (natural frequencies); 2x2 table 83.8%; example from Table 2; ‘85 of 265’ is our arithmetic from the paper’s numbers; in the Cache’s 60-day clock; browser-verbatim, Opus V4 Dec. 29",
+      "img": null
+     }
+    }
+   ]
+  }
+ ]
+}
